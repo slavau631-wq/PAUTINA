@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAUTINA TEMSHIKOV Chat</title>
+    <meta name="description" content="Invite page for PAUTINA TEMSHIKOV Chat">
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '824503167400273');
+      fbq('track', 'PageView');
+    </script>
+    <style>
+      :root {
+        --bg-top: #c6dfb5;
+        --bg-bottom: #dce5aa;
+        --card: #ffffff;
+        --text: #111111;
+        --muted: #707070;
+        --accent: #2f8fdf;
+        --accent-dark: #2579c0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.35), transparent 22%),
+          radial-gradient(circle at 80% 90%, rgba(255, 255, 255, 0.25), transparent 18%),
+          linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      }
+
+      .shell {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 18px 22px;
+        background: rgba(255, 255, 255, 0.72);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 18px;
+        font-weight: 700;
+      }
+
+      .brand-mark {
+        width: 42px;
+        height: 42px;
+        border-radius: 999px;
+        display: grid;
+        place-items: center;
+        color: white;
+        font-size: 20px;
+        background: linear-gradient(180deg, #41a3ea 0%, #1d7fd5 100%);
+      }
+
+      .download {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 10px 20px;
+        border-radius: 999px;
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 800;
+        letter-spacing: 0.03em;
+        background: linear-gradient(180deg, #45a7ef 0%, #2481d5 100%);
+        box-shadow: 0 10px 20px rgba(47, 143, 223, 0.24);
+      }
+
+      .stage {
+        flex: 1;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 22px;
+      }
+
+      .card {
+        width: min(100%, 548px);
+        padding: 34px 28px 30px;
+        border-radius: 28px;
+        background: var(--card);
+        box-shadow: 0 22px 60px rgba(0, 0, 0, 0.14);
+        text-align: center;
+      }
+
+      .avatar {
+        width: 148px;
+        height: 148px;
+        object-fit: cover;
+        border-radius: 999px;
+        display: block;
+        margin: 0 auto 24px;
+      }
+
+      h1 {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(34px, 5vw, 46px);
+        line-height: 0.98;
+        letter-spacing: 0.02em;
+      }
+
+      .sub {
+        display: block;
+        margin-top: 6px;
+        font-size: clamp(28px, 4vw, 40px);
+      }
+
+      .meta {
+        margin-top: 18px;
+        color: var(--muted);
+        font-size: 18px;
+      }
+
+      .welcome {
+        margin: 26px 0 14px;
+        font-size: 22px;
+        font-weight: 500;
+      }
+
+      .content {
+        margin: 0 auto;
+        max-width: 420px;
+        font-size: 18px;
+        line-height: 1.55;
+      }
+
+      .content strong {
+        display: block;
+        margin-bottom: 4px;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 24px;
+      }
+
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 210px;
+        min-height: 58px;
+        margin-top: 28px;
+        padding: 14px 28px;
+        border-radius: 999px;
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 800;
+        background: linear-gradient(180deg, var(--accent) 0%, var(--accent-dark) 100%);
+        box-shadow: 0 14px 32px rgba(47, 143, 223, 0.24);
+      }
+
+      .note {
+        margin: 26px auto 0;
+        max-width: 400px;
+        color: var(--muted);
+        font-size: 18px;
+        line-height: 1.4;
+      }
+
+      @media (max-width: 560px) {
+        .topbar {
+          padding: 14px 16px;
+        }
+
+        .brand {
+          font-size: 16px;
+        }
+
+        .brand-mark {
+          width: 38px;
+          height: 38px;
+          font-size: 18px;
+        }
+
+        .download {
+          min-height: 40px;
+          padding: 10px 16px;
+          font-size: 13px;
+        }
+
+        .stage {
+          padding: 18px 16px 26px;
+        }
+
+        .card {
+          padding: 26px 18px 24px;
+          border-radius: 22px;
+        }
+
+        .avatar {
+          width: 120px;
+          height: 120px;
+          margin-bottom: 20px;
+        }
+
+        .welcome,
+        .content,
+        .note,
+        .meta {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark">➤</div>
+          <div>Open Chat Preview</div>
+        </div>
+        <a class="download" data-pixel-event="top_open_button" href="https://t.me/+hxCFAyD1O0s1YjYy">OPEN</a>
+      </header>
+
+      <main class="stage">
+        <section class="card">
+          <img class="avatar" src="logo.jpeg" alt="PAUTINA TEMSHIKOV Chat">
+
+          <h1>
+            PAUTINA TEMSHIKOV
+            <span class="sub">Chat</span>
+          </h1>
+
+          <div class="meta">710 members, 344 online</div>
+
+          <div class="welcome">ВАС ПРИВЕТСТВУЕТ ЧАТ</div>
+
+          <div class="content">
+            <strong>PAUTINA TEMSHIKOV</strong>
+            <div>Переход в чат по кнопке ниже.</div>
+          </div>
+
+          <a class="cta" data-pixel-event="join_group_button" href="https://t.me/+hxCFAyD1O0s1YjYy">JOIN GROUP</a>
+
+          <div class="note">
+            You are invited to the group <strong>PAUTINA TEMSHIKOV Chat</strong>. Click above to join.
+          </div>
+        </section>
+      </main>
+    </div>
+    <script>
+      document.querySelectorAll('[data-pixel-event]').forEach(function(el) {
+        el.addEventListener('click', function() {
+          if (typeof fbq === 'function') {
+            fbq('track', 'Lead', {
+              event_name: el.getAttribute('data-pixel-event'),
+              destination: 'https://t.me/+hxCFAyD1O0s1YjYy'
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
